@@ -1,4 +1,4 @@
-# Definitions
+# Define your Terms
 
 Let's use this page to say what words mean.
 
