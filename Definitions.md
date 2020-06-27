@@ -11,6 +11,6 @@ Imagine the reader has the background of a curious developer or machine learning
 
 ## Local Definitions
 
-* __Meaningless:__ If you see this in the Issues or code comments, we're probably talking about [this paper](background/keogh-lin-clustering-of-timeseries-subsequences-is-meaningless.pdf).
+* __Meaningless:__ If you see this in the Issues or code comments, we're probably talking about [this paper](https://github.com/babel-publishing/manifolder/blob/master/background/keogh-lin-clustering-of-timeseries-subsequences-is-meaningless.pdf).
 
-* __Keogh:__ If you see this in the Issues or code comments, we're probably talking about [this paper](background/keogh-lin-clustering-of-timeseries-subsequences-is-meaningless.pdf).
+* __Keogh:__ If you see this in the Issues or code comments, we're probably talking about [this paper](https://github.com/babel-publishing/manifolder/blob/master/background/keogh-lin-clustering-of-timeseries-subsequences-is-meaningless.pdf).
